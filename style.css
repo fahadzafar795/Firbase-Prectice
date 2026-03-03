@@ -1,0 +1,13 @@
+
+.google-btn {
+  padding: 10px 20px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.google-btn img {
+  vertical-align: middle;
+  margin-right: 8px;
+}
